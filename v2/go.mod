@@ -1,0 +1,7 @@
+module github.com/Ng1n3/mymath/v2
+
+go 1.24.0
+
+toolchain go1.24.6
+
+require golang.org/x/exp v0.0.0-20250819193227-8b4c13bb791b // indirect
